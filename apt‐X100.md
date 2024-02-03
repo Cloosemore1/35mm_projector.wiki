@@ -4,4 +4,7 @@ The audio codec used on DTS CD-ROMs is apt-X100, an ADPCM codec originally devel
 Relevant documentation, including AES conference papers, patents, and Dr. Smyth's thesis are included in this repository for additional reference, and will be cited here as referenced.
 
 ## apt-X100 Decoder
+The apt-X100 algorithm is a sub-band ADPCM codec with a fixed 4:1 compression ratio. In the cinema implementation, it converts 16-bit, 44.1kHz PCM audio into 16-bit ADPCM codewords at 11.025kHz. A diagram of the decoder process is shown below:
+
+<img width="430" alt="Screenshot 2024-02-02 at 10 02 11 PM" src="https://github.com/Cloosemore1/35mm_projector/assets/60021392/e4e07eab-634f-477f-b853-8186c0738672">
 
