@@ -1,0 +1,3 @@
+This page will document how Cinema DTS works on 35mm film, as well as how the software and hardware decoders for the project were designed.
+
+DTS is one of 3 major competing digital sound formats on 35mm film. In the system, a timecode is printed to the film between the analog optical track and the picture area. This timecode is utilized to synchronize playback of the film soundtrack from separate CD-ROM.
