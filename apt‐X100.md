@@ -10,5 +10,7 @@ The apt-X100 algorithm is a sub-band ADPCM codec with a fixed 4:1 compression ra
 
 Where 1/Q is an inverse backward adaptive quantizer, ∆ is the quantizer step size adaptor, and P is a backward adaptive predictor.
 
+The first step in the decoding process is the demultiplexing of the 16-bit codeword. At the encoder, the original PCM signal was split via a QMF into 4, equal width sub-bands of 0-5.5kHz, 5.5-11kHz, 11-16.5kHz, and 16.5-22kHz. These sub-bands can then be sampled at one quarter the original sampling rate due to the band limitation of each sub-band. The four sub-bands go through the encoding process, and the ADPCM codewords generated from each band are multiplexed into a single, 16-bit word transmitted at 11.025kHz. In apt-X100, the bit allocation for each sub-band is fixed at 8 bits for the low, 4 bits for the middle-low, and 2 bits for the 2 highest sub-bands. These sub-band codewords are then demultiplexed out of the 16-bit word by the decoder.
 
+After the original sub-band codewords are retrieved, 
 
