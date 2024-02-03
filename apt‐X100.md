@@ -8,3 +8,7 @@ The apt-X100 algorithm is a sub-band ADPCM codec with a fixed 4:1 compression ra
 
 <img width="430" alt="Screenshot 2024-02-02 at 10 02 11 PM" src="https://github.com/Cloosemore1/35mm_projector/assets/60021392/e4e07eab-634f-477f-b853-8186c0738672">
 
+Where 1/Q is an inverse backward adaptive quantizer, ∆ is the quantizer step size adaptor, and P is a backward adaptive predictor.
+
+
+
